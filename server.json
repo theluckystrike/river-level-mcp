@@ -3,12 +3,12 @@
   "name": "io.github.theluckystrike/river-level-mcp",
   "title": "River Level MCP",
   "description": "Live US river levels, streamflow and NWS flood forecasts from USGS stream gauges.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/river-level-mcp",
     "source": "github"
   },
-  "websiteUrl": "https://lakelevelnow.com",
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/river-level-mcp/",
   "remotes": [
     {
       "type": "streamable-http",
